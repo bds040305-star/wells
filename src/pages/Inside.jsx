@@ -31,9 +31,9 @@ export default function Inside({ onChat }) {
             작은 우리 정원
           </h2>
           <p className="section-description">
-            누구나 쉽고 편리하게 채소를 키우고,
+            집에서 채소를 키우는 방법과
             <br />
-            직접 길러 더욱 믿을 수 있는 신선함을 경험해보세요.
+            미니팜의 제품 구조를 살펴보세요.
           </p>
           <div className="product-card">
             <div
@@ -78,9 +78,9 @@ export default function Inside({ onChat }) {
             <p>
               {product === "wide" ? (
                 <>
-                  채소 소비가 많을 땐 12구 와이드형.
+                  여러 채소를 기르고 싶다면 12구 와이드형.
                   <br />
-                  우리 집 공간과 식습관에 맞춰 골라보세요.
+                  우리 집 공간과 재배 규모에 맞춰 골라보세요.
                 </>
               ) : (
                 <>

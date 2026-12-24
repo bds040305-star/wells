@@ -8,7 +8,7 @@ export default function Structure({ onNavigate }) {
     "MODE · 식물이 자라는 재배 공간을 살펴보세요.",
     "TIMER · 생활 리듬에 맞춰 시간을 설정해요.",
     "DRAIN · 하부 물통에서 물을 공급하고 관리해요.",
-    "HARVEST · 직접 키운 신선함을 식탁으로.",
+    "GROW · 재배할 채소와 관리 방식을 살펴보세요.",
   ];
   const selectStructure = (index) => {
     setStructureStep(index);
@@ -19,7 +19,7 @@ export default function Structure({ onNavigate }) {
     ["MODE", "모드 설정하기", "원하는 재배 모드를 손쉽게 선택해요.", "mode"],
     ["TIMER", "시간 맞추기", "생활 리듬에 맞춰 시간을 설정해요.", "timer"],
     ["DRAIN", "물 채우기", "배수 기능으로 관리까지 간편하게.", "water"],
-    ["HARVEST", "바로 먹기!", "수확이 실제 식탁 경험으로 연결", "vegetables"],
+    ["GROW", "채소 고르기", "재배할 채소와 관리 방법을 확인해요.", "vegetables"],
   ];
   return (
     <>

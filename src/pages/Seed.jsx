@@ -17,9 +17,9 @@ export default function Seed({ onSelect, openControl }) {
             키워볼까요?
           </h2>
           <p className="section-description">
-            씨앗을 고르고, 빛과 물을 조절하며 재배 과정을
+            채소를 고르고, 빛과 물을 조절하는 방법을
             <br />
-            경험해 보세요.
+            시연 화면에서 체험해 보세요.
           </p>
           <div className="vegetable-list">
             {vegetables.map((v) => (
@@ -48,7 +48,7 @@ export default function Seed({ onSelect, openControl }) {
               openControl("mode");
             }}
           >
-            이 채소 키워보기
+            이 채소 관리 체험
           </Action>
         </section>
         <section className="everyday section-pad" data-preview="everyday">
@@ -56,10 +56,10 @@ export default function Seed({ onSelect, openControl }) {
           <h2>
             키우는 즐거움이
             <br />
-            식탁 위의 신선함으로.
+            수확의 기쁨으로.
           </h2>
           <p>
-            작은 채소를 돌보고 수확하는 일상,
+            작은 채소를 돌보는 재배의 과정,
             <br />
             웰스 미니팜과 함께 시작해 보세요.
           </p>
